@@ -1,0 +1,19 @@
+{
+  "name": "wechat-xxy",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "WeChat ↔ Claude bridge with xxy persona",
+  "scripts": {
+    "start": "node index.mjs",
+    "daemon": "pm2 start index.mjs --name xxy",
+    "stop": "pm2 stop xxy",
+    "logs": "pm2 logs xxy",
+    "status": "pm2 status xxy"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "dotenv": "^16.4.7",
+    "wx-clawbot": "^0.0.18",
+    "qrcode-terminal": "^0.12.0"
+  }
+}

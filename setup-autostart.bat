@@ -1,0 +1,3 @@
+@echo off
+echo Starting setup (will request admin)...
+powershell.exe -ExecutionPolicy Bypass -File "%~dp0setup-autostart.ps1"
